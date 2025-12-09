@@ -3,10 +3,12 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { SmokeChartComponent } from './smoke-chart/smoke-chart.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    SmokeChartComponent
   ],
   imports: [
     BrowserModule,
